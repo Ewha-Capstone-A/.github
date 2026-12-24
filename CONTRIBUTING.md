@@ -13,6 +13,8 @@
 | style    | 코드 포맷팅 및 스타일 수정     |
 | perf     | 성능 개선                      |
 | ci       | CI/CD 및 자동화 설정           |
+<img width="369" height="35" alt="image" src="https://github.com/user-attachments/assets/87498195-ce18-47d3-bdcf-02411477bcf6" />
+
 
 ## 2. Issue Convention
 

@@ -1,0 +1,40 @@
+name: "버그 수정 (Fix)"
+description: "오류 또는 의도하지 않은 동작을 수정합니다."
+title: "[Fix] "
+labels: ["fix"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 오류 설명
+      description: 발생한 오류와 기대한 동작을 작성해 주세요.
+      placeholder: |
+        - 실제 동작:
+        - 기대 동작:
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 재현 방법
+      description: 오류를 재현하는 순서와 필요한 환경 또는 입력 조건을 작성해 주세요.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 오류 로그 및 참고 자료
+      description: 오류 로그, 스크린샷 또는 관련 이슈를 첨부해 주세요. 비밀번호, 토큰 및 개인정보는 제거해 주세요.
+    validations:
+      required: false
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 완료 조건
+      description: 수정 완료 및 재발 방지를 확인할 기준을 작성해 주세요.
+    validations:
+      required: true
